@@ -1,0 +1,26 @@
+asset_path,kind,author_or_tool,created,license,source,notes
+public/assets/audio/voice/char_deng.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,单字念白「灯」；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/char_huo.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,单字念白「火」；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/char_mu.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,单字念白「木」；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/char_nuan.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,单字念白「暖」；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/char_ren.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,单字念白「人」；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/char_shi.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,单字念白「石」；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/char_shui.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,单字念白「水」；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/ending.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,收尾旁白语音；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/minigame.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,收尾小游戏开场语音；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/quiz_deng.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,认读语音提示（灯）；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/quiz_huo.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,认读语音提示（火）；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/quiz_mu.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,认读语音提示（木）；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/quiz_nuan.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,认读语音提示（暖）；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/quiz_ren.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,认读语音提示（人）；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/quiz_shi.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,认读语音提示（石）；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/quiz_shui.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,认读语音提示（水）；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/thanks.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,收尾小游戏感谢语音；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/trace_invite.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,描红升级邀请语音；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+public/assets/audio/voice/welcome.mp3,voice_zh-CN,Project Campfire via macOS `say` (voice Tingting) + ffmpeg,2026-12-25,CC0-1.0,original-synthetic-offline,开场招呼语音；macOS 内置普通话语音离线合成，切片占位；未经真人审听/教师审校，正式版需替换；无外部下载
+src/render/*.ts,art_runtime,Project Campfire (code-drawn Canvas 2D illustration),2026-12-25,CC0-1.0,original-code,场景/角色/道具/粒子全部由原创 Canvas 2D 路径与渐变实时绘制（预烘焙冷/暖两层 + 动态光效）；未使用任何外部图片、AI 生成图或第三方素材
+content/chars.json#strokes,stroke_paths,Project Campfire (hand-authored polylines),2026-12-25,CC0-1.0,original-manual,7 字共 38 条笔顺路径为原创手工建模（0–100 方框折线中心线），仅作描红引导；未使用任何第三方笔画数据库或字体轮廓提取；笔画数按通用规范笔顺核对
+src/audio/*.ts + content/audio.json,music_sfx_ambient,Project Campfire (WebAudio synthesis at runtime),2026-12-25,CC0-1.0,original-procedural,冷/暖两层音乐、环境声（风/海/火/泉）与全部 SFX 由 WebAudio 振荡器/噪声/滤波器实时原创合成，不引用现成旋律或采样
+"fonts: system-ui, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Yuanti SC",font,OS vendor built-in fonts (not bundled),2026-12-25,system-font-not-redistributed,system-font-stack,不打包、不下载任何字体文件；仅调用设备系统字体显示汉字与界面文字（离线可用）
+src/ui/icons.ts,icon,Project Campfire (hand-drawn inline SVG),2026-12-25,CC0-1.0,original-svg,界面图标为原创内联 SVG 路径
+docs/00-charter.md & docs/01-vertical-slice.md,design_reference,Adapted from Kickoff Kit 01/02 (Project Campfire research artifacts),2026-12-25,internal-reference,kickoff-kit,宪章与切片定义由本项目调研 Kickoff Kit 01/02 落成，并写入用户拍板 1A+2C+3A+4A+5A；未复制旧项目 hanzi-island 代码/数据/素材

@@ -1,0 +1,32 @@
+{
+  "name": "campfire",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "篝火计划 / Project Campfire — 手绘 2.5D 立体绘本风汉字小游戏（Vertical Slice v0.1）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:single": "tsc --noEmit && SINGLEFILE=1 vite build --outDir dist-single",
+    "preview": "vite preview --port 4173 --strictPort",
+    "preview:single": "vite preview --outDir dist-single --port 4174 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint:content": "tsx tools/lint-content.ts",
+    "e2e": "playwright test",
+    "perf:check": "node tools/perf-check.mjs",
+    "shots": "node tools/screenshots.mjs",
+    "record": "node tools/record-demo.mjs",
+    "voice": "bash scripts/gen-voice.sh"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "22.20.8",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "vite-plugin-singlefile": "2.3.4",
+    "vitest": "3.2.7"
+  }
+}

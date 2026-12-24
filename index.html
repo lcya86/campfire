@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2c3550" />
+    <meta name="description" content="篝火计划 · 小码头 — 给 6–8 岁孩子的原创手绘 2.5D 立体绘本汉字小游戏" />
+    <title>篝火计划 · 小码头</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="page-glow" aria-hidden="true"></div>
+      <div id="stage-wrap">
+        <div id="stage" aria-label="小码头游戏舞台">
+          <canvas id="scene" width="1280" height="720" aria-label="小码头场景"></canvas>
+          <div id="ui" class="ui-layer"></div>
+          <div id="fx" class="fx-layer" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div id="boot" class="boot">小码头正在醒来…</div>
+      <noscript><div class="boot">请打开 JavaScript 后再来小码头玩。</div></noscript>
+    </div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "things": [
+    {
+      "id": "firePit",
+      "name": "火塘",
+      "kind": "station",
+      "actionCharId": "huo",
+      "states": [
+        { "id": "cold", "label": "冷灰火塘" },
+        { "id": "lit", "label": "火亮了" },
+        { "id": "campfire", "label": "小篝火" }
+      ],
+      "note": "冷灰 + 木炭 → 认「火」点亮 → 添「木」变成篝火。"
+    },
+    {
+      "id": "spring",
+      "name": "泉眼",
+      "kind": "station",
+      "actionCharId": "shui",
+      "states": [
+        { "id": "dry", "label": "干泉眼" },
+        { "id": "flowing", "label": "泉眼出水" }
+      ],
+      "note": "认「水」→ 竹管出水、石盆蓄水、阿砾的水桶满了。"
+    },
+    {
+      "id": "woodRack",
+      "name": "木料架",
+      "kind": "station",
+      "actionCharId": "mu",
+      "states": [
+        { "id": "forgotten", "label": "木料忘了自己" },
+        { "id": "ready", "label": "木料可以搬了" },
+        { "id": "placed", "label": "木料添进火塘" }
+      ],
+      "note": "认「木」→ 得到一块可拖动的木料；拖到火塘边与火组合。"
+    },
+    {
+      "id": "lamp",
+      "name": "码头灯",
+      "kind": "station",
+      "actionCharId": "deng",
+      "states": [
+        { "id": "unlit", "label": "熄着的码头灯" },
+        { "id": "lit", "label": "码头灯亮了" }
+      ],
+      "note": "篝火升起后才肯亮；认「灯」→ 灯亮、镜头拉远、收尾。"
+    },
+    {
+      "id": "stones",
+      "name": "石堆",
+      "kind": "optional",
+      "actionCharId": "shi",
+      "states": [
+        { "id": "pile", "label": "岸边的石堆" },
+        { "id": "path", "label": "石径铺好" },
+        { "id": "lantern", "label": "石灯亮起" }
+      ],
+      "note": "可选：泉眼出水后出现；认「石」铺石径，描「石」点亮小石灯。"
+    },
+    {
+      "id": "paperDoll",
+      "name": "小纸人",
+      "kind": "optional",
+      "actionCharId": "ren",
+      "states": [
+        { "id": "box", "label": "木箱上的小纸人" },
+        { "id": "dolls", "label": "四个小纸人手拉手" },
+        { "id": "bunting", "label": "纸人彩旗" }
+      ],
+      "note": "可选：篝火后出现；认「人」摆出四个纸人，描「人」挂起纸人彩旗。"
+    },
+    {
+      "id": "hut",
+      "name": "小草屋",
+      "kind": "scenery",
+      "actionCharId": null,
+      "states": [
+        { "id": "dark", "label": "窗子暗着" },
+        { "id": "glow", "label": "窗子透出暖光" }
+      ],
+      "note": "火塘亮后窗子透出暖光，烟囱冒烟。"
+    },
+    {
+      "id": "boat",
+      "name": "小木船",
+      "kind": "scenery",
+      "actionCharId": null,
+      "states": [{ "id": "bobbing", "label": "在水面轻轻摇" }],
+      "note": "点一下会晃一晃。"
+    }
+  ]
+}

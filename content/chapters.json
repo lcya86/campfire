@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "id": "dock-night",
+  "title": "晚风码头",
+  "scene": {
+    "horizonY": 356,
+    "landmark": { "firePit": [610, 594], "springBasin": [852, 566], "springSpout": [842, 508], "woodRack": [402, 534], "lampHead": [1140, 378], "lampBase": [1140, 560], "hutWindow": [152, 494], "hutChimney": [258, 404], "stonePile": [868, 664], "stoneLantern": [918, 646], "paperDoll": [298, 622], "dockStart": [896, 592], "dockEnd": [1264, 520], "boat": [1176, 660] },
+    "warmth": {
+      "base": 0.06,
+      "max": 1.0,
+      "weights": {
+        "fireLit": 0.30,
+        "waterOut": 0.10,
+        "campfire": 0.26,
+        "lampLit": 0.20,
+        "stoneRing": 0.05,
+        "stoneLantern": 0.05,
+        "dolls": 0.03,
+        "bunting": 0.04,
+        "afterglow": 0.08
+      }
+    },
+    "hotspots": [
+      { "id": "firePit", "kind": "char", "charId": "huo", "thingId": "firePit", "x": 610, "y": 590, "radius": 110, "requires": null, "lockedBehavior": "none", "lockedBubble": "" },
+      { "id": "spring", "kind": "char", "charId": "shui", "thingId": "spring", "x": 856, "y": 538, "radius": 94, "requires": null, "lockedBehavior": "none", "lockedBubble": "" },
+      { "id": "woodRack", "kind": "char", "charId": "mu", "thingId": "woodRack", "x": 402, "y": 528, "radius": 90, "requires": null, "lockedBehavior": "none", "lockedBubble": "" },
+      { "id": "lamp", "kind": "char", "charId": "deng", "thingId": "lamp", "x": 1140, "y": 384, "radius": 92, "requires": { "flag": "campfire", "is": true }, "lockedBehavior": "bubble", "lockedBubble": "lampLocked" },
+      { "id": "stones", "kind": "char", "charId": "shi", "thingId": "stones", "x": 868, "y": 660, "radius": 72, "requires": { "flag": "waterOut", "is": true }, "lockedBehavior": "hidden", "lockedBubble": "" },
+      { "id": "paperDoll", "kind": "char", "charId": "ren", "thingId": "paperDoll", "x": 298, "y": 604, "radius": 72, "requires": { "flag": "campfire", "is": true }, "lockedBehavior": "hidden", "lockedBubble": "" }
+    ],
+    "goals": [
+      { "id": "fire", "when": { "flag": "fireLit", "is": false }, "textKey": "goals.fire", "hotspot": "firePit", "resident": "anuo" },
+      { "id": "water", "when": { "flag": "waterOut", "is": false }, "textKey": "goals.water", "hotspot": "spring", "resident": "ali" },
+      { "id": "wood", "when": { "flag": "muKnown", "is": false }, "textKey": "goals.wood", "hotspot": "woodRack", "resident": "ahe" },
+      { "id": "campfire", "when": { "flag": "campfire", "is": false }, "textKey": "goals.campfire", "hotspot": "firePit", "resident": "ahe" },
+      { "id": "lamp", "when": { "flag": "lampLit", "is": false }, "textKey": "goals.lamp", "hotspot": "lamp", "resident": "xiaoman" },
+      { "id": "free", "when": null, "textKey": "goals.free", "hotspot": null, "resident": null }
+    ]
+  },
+  "residents": [
+    {
+      "id": "anuo",
+      "name": "阿糯",
+      "bio": "圆滚滚、怕冷，说话慢吞吞；有了火就挪不动步。",
+      "voiceBase": 300,
+      "voiceRange": 70,
+      "scale": 1.0,
+      "spots": { "idle": [468, 568], "fire": [516, 606], "campfire": [516, 606], "lamp": [516, 606] },
+      "lines": [
+        { "when": { "flag": "lampLit", "is": true }, "key": "lamp", "texts": ["今晚真舒服呀。", "码头亮亮的，真好。"] },
+        { "when": { "flag": "campfire", "is": true }, "key": "campfire", "texts": ["篝火更暖啦！", "阿禾，快来坐呀。"] },
+        { "when": { "flag": "fireLit", "is": true }, "key": "fire", "texts": ["火塘好暖和，谢谢呀！", "烤烤手，真舒服。"] },
+        { "when": null, "key": "cold", "texts": ["好冷呀……手都僵了。", "风好大，火塘怎么不亮呢？"] }
+      ]
+    },
+    {
+      "id": "ali",
+      "name": "阿砾",
+      "bio": "抱着空水桶，渴得没力气；喝饱了会蹦得老高。",
+      "voiceBase": 360,
+      "voiceRange": 90,
+      "scale": 1.0,
+      "spots": { "idle": [746, 560], "drink": [826, 566], "fire": [826, 566], "post": [790, 594] },
+      "lines": [
+        { "when": { "flag": "lampLit", "is": true }, "key": "lamp", "texts": ["有火有水有灯，真好呀。", "明天还来码头玩！"] },
+        { "when": { "flag": "campfire", "is": true }, "key": "campfire", "texts": ["火大了，水也甜！", "这桶水够喝到明天啦。"] },
+        { "when": { "flag": "waterOut", "is": true }, "key": "post", "texts": ["咕嘟咕嘟——活过来啦！", "水甜甜的，你也喝一口？"] },
+        { "when": null, "key": "dry", "texts": ["水桶空空的……好渴。", "泉眼怎么不出水了？"] }
+      ]
+    },
+    {
+      "id": "xiaoman",
+      "name": "小满",
+      "bio": "捧着纸灯笼的小姑娘，一心想把码头灯点亮。",
+      "voiceBase": 430,
+      "voiceRange": 100,
+      "scale": 0.92,
+      "spots": { "idle": [986, 590], "campfire": [1032, 584], "lamp": [1104, 578] },
+      "lines": [
+        { "when": { "flag": "lampLit", "is": true }, "key": "lamp", "texts": ["灯亮啦！谢谢你！", "你看，码头像星星一样。"] },
+        { "when": { "flag": "campfire", "is": true }, "key": "campfire", "texts": ["火大了！灯也快亮了吧？", "灯就在那儿，就差一个字啦！"] },
+        { "when": null, "key": "wait", "texts": ["天快黑了，码头灯还没亮……", "灯忘了自己的字，怎么办呀？"] }
+      ]
+    },
+    {
+      "id": "ahe",
+      "name": "阿禾",
+      "bio": "搬着小木凳，想找个暖和的地方坐下哼歌。",
+      "voiceBase": 260,
+      "voiceRange": 70,
+      "scale": 1.06,
+      "spots": { "idle": [700, 552], "fire": [714, 608] },
+      "lines": [
+        { "when": { "flag": "lampLit", "is": true }, "key": "lamp", "texts": ["大家坐在一起，真暖和。", "我哼首歌给大家听。"] },
+        { "when": { "flag": "campfire", "is": true }, "key": "campfire", "texts": ["篝火！我的小凳子派上用场啦。", "坐着烤火，脚趾头都暖了。"] },
+        { "when": null, "key": "wait", "texts": ["要是有地方坐一会儿就好了。", "我有小凳子，可哪里暖和呢？"] }
+      ]
+    }
+  ],
+  "bubbles": {
+    "lampLocked": { "resident": "xiaoman", "texts": ["先把火生旺，灯才肯亮呢。", "火塘亮起来，灯就有力气啦。"] },
+    "woodReady": { "resident": "ahe", "texts": ["把木料添到火塘边吧！", "木和火在一起，会变成什么呢？"] },
+    "campfire": { "resident": "ahe", "texts": ["哇！是篝火！"] },
+    "lampLit": { "resident": "xiaoman", "texts": ["灯亮啦！谢谢你！"] },
+    "fire": { "resident": "anuo", "texts": ["火塘亮啦，好暖和！"] },
+    "water": { "resident": "ali", "texts": ["咕嘟咕嘟——活过来啦！"] },
+    "stones": { "resident": "ali", "texts": ["哇，铺上石板路啦！"] },
+    "stoneLantern": { "resident": "ahe", "texts": ["石灯亮啦，真好看！"] },
+    "dolls": { "resident": "xiaoman", "texts": ["四个小纸人手拉手！"] },
+    "bunting": { "resident": "anuo", "texts": ["彩旗飘起来啦，像过节！"] },
+    "afterglow": { "resident": "ahe", "texts": ["暖洋洋的，真不想走呀。"] },
+    "welcome": { "resident": "anuo", "texts": ["好冷呀……你能帮帮我们吗？"] }
+  },
+  "ending": {
+    "narration": "小码头，暖了。",
+    "voice": "ending",
+    "camera": { "zoom": 0.92, "cx": 640, "cy": 352, "duration": 3.0, "hold": 1.2 },
+    "afterglowNarration": "暖暖的，不想走啦。"
+  },
+  "minigame": {
+    "voice": "minigame",
+    "thanksVoice": "thanks",
+    "rounds": [
+      { "charId": "huo", "glyph": "火", "options": ["水", "火", "木"] },
+      { "charId": "shui", "glyph": "水", "options": ["木", "水", "火"] },
+      { "charId": "mu", "glyph": "木", "options": ["火", "木", "水"] }
+    ]
+  },
+  "ambient": {
+    "windGust": { "minDelay": 6.0, "maxDelay": 12.0 },
+    "breathInterval": 1.7,
+    "birdInterval": 7.0
+  }
+}

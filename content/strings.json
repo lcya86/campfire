@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "docTitle": "篝火计划 · 小码头",
+  "title": "小码头",
+  "subtitle": "篝火计划 · 第一夜",
+  "tagline": "岛上的人忘了字，你愿意帮帮他们吗？",
+  "start": "开始玩",
+  "continue": "继续玩",
+  "startHint": "点一下，故事就开始啦",
+  "parentNote": "没有广告 · 没有内购 · 不上传数据 · 存档只在这台设备上",
+  "credits": "原创原型 · Vertical Slice v0.1",
+  "restart": "重新开始",
+  "clearSave": "清空存档",
+  "confirmClearTitle": "要清空存档吗？",
+  "confirmClearBody": "清空后，小码头会回到冷清清的样子。",
+  "confirmYes": "清空",
+  "confirmNo": "再想想",
+  "hud": {
+    "now": "现在",
+    "soundOn": "声音：开",
+    "soundOff": "声音：关",
+    "pause": "歇一会儿",
+    "muted": "声音关掉了",
+    "unmuted": "声音打开啦"
+  },
+  "goals": {
+    "fire": "阿糯好冷，去点亮火塘",
+    "water": "阿砾口渴了，让泉眼出水",
+    "wood": "阿禾想坐，去认一认木料",
+    "campfire": "把「木」拖到火塘边，添一把火",
+    "lamp": "小满想点亮码头灯",
+    "free": "小码头暖了，随便玩吧"
+  },
+  "tray": {
+    "findTitle": "找一找：{pinyin}",
+    "listen": "听一听",
+    "tapHint": "听一听，点出这个字",
+    "wrongSoft": "再听一次，慢慢来",
+    "hintPoint": "字灵指给你看",
+    "skip": "先不找"
+  },
+  "invite": {
+    "title": "想让「{char}」更亮吗？",
+    "sub": "描一描「{char}」，小码头会更暖",
+    "trace": "描一描「{char}」",
+    "later": "先这样，继续玩",
+    "done": "已经描过啦",
+    "voice": "trace_invite"
+  },
+  "trace": {
+    "title": "描一描「{char}」",
+    "subtitle": "从亮点开始，顺着虚线描；写歪了也没关系",
+    "assist": "字灵帮我写",
+    "skip": "先不描了",
+    "done": "写好啦！更亮啦！",
+    "helped": "字灵帮你写好啦，一样棒！",
+    "progress": "第 {n} 笔 / 共 {total} 笔",
+    "dotHint": "点一下小圆点",
+    "strokeHint": "按住，顺着虚线描"
+  },
+  "ending": {
+    "title": "小码头，暖了",
+    "sub": "火塘、泉水、篝火、码头灯，都是你点亮的。",
+    "playMore": "再玩一会儿",
+    "save": "保存",
+    "end": "结束",
+    "saved": "已经记住啦",
+    "warmChip": "认识「暖」吗？",
+    "warmDone": "暖洋洋的"
+  },
+  "minigame": {
+    "title": "帮小满找回字",
+    "sub": "听一听，把灯笼上的字找回来",
+    "skip": "直接说晚安",
+    "round": "第 {n} 盏灯笼",
+    "hint": "字灵指给你看",
+    "done": "三个字都找回来啦！",
+    "thanks": "谢谢你，小满记住啦。",
+    "back": "回去看看",
+    "lantern": "灯笼 {n}"
+  },
+  "summary": {
+    "title": "晚安，小码头",
+    "line": "今天，你让小码头亮起来了。",
+    "known": "认出的字",
+    "traced": "描过的字",
+    "helped": "帮到的居民",
+    "playAgain": "再玩一会儿",
+    "clear": "清空存档，重新开始",
+    "clearDone": "存档清空啦"
+  },
+  "pause": {
+    "title": "歇一会儿",
+    "note": "小码头会在这里等你回来。",
+    "resume": "继续玩"
+  },
+  "errors": {
+    "noCanvas": "这个浏览器画不出绘本，换一个浏览器试试吧。",
+    "noAudio": "声音暂时打不开，画面还可以玩。",
+    "saveFailed": "这次没记住存档，但还可以继续玩。"
+  },
+  "loading": "小码头正在醒来…",
+  "welcomeVoice": "welcome",
+  "notYet": "还没好呢，再等等"
+}
