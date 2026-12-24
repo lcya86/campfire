@@ -1,0 +1,34 @@
+// 校验单文件离线构建：以 file:// 直接打开 dist-single/index.html，无任何网络请求，能开局并点亮火塘。
+import { chromium } from '@playwright/test';
+import path from 'node:path';
+import fs from 'node:fs';
+const file = path.resolve('dist-single/index.html');
+if (!fs.existsSync(file)) { console.error('缺少 dist-single/index.html，请先 pnpm build:single'); process.exit(1); }
+const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, locale: 'zh-CN' });
+const page = await ctx.newPage();
+const errors = [];
+const requests = [];
+page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+page.on('pageerror', (e) => errors.push(e.message));
+page.on('request', (r) => requests.push(r.url()));
+await page.goto('file://' + file, { waitUntil: 'load' });
+await page.waitForFunction(() => !!window.__campfire, null, { timeout: 20000 });
+await page.waitForTimeout(800);
+await page.click('#btn-start');
+await page.waitForFunction(() => window.__campfire.getOverlay() === 'none', null, { timeout: 8000 });
+await page.waitForTimeout(1500);
+const [x, y] = await page.evaluate(() => window.__campfire.hotspotClient('firePit'));
+await page.mouse.click(x, y);
+await page.waitForFunction(() => window.__campfire.getOverlay() === 'quiz', null, { timeout: 6000 });
+await page.click('#tray-options .glyph-card[data-glyph="火"]');
+await page.waitForFunction(() => window.__campfire.getState().flags.fireLit, null, { timeout: 6000 });
+await page.waitForTimeout(900);
+const audioUnlocked = await page.evaluate(() => window.__campfire.getAudioUnlocked());
+const external = requests.filter((u) => !u.startsWith('file://') && !u.startsWith('data:') && !u.startsWith('blob:'));
+const sizeKB = Math.round(fs.statSync(file).size / 1024);
+await page.screenshot({ path: 'review/single-file-check.png' });
+console.log(`single-file: ${sizeKB} KB | file:// 打开成功 | 请求 ${requests.length} 个（外部 ${external.length}） | audio=${audioUnlocked} | errors=${errors.length}`);
+if (external.length) console.log('external requests:', external);
+await browser.close();
+if (errors.length || external.length) process.exit(1);

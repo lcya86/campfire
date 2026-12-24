@@ -54,7 +54,7 @@ export function matchWhen(state: GameState, cond: CondLike | null | undefined): 
     return getFlag(state, cond.flag) === cond.is;
   }
   if (typeof cond.char === 'string' && typeof cond.field === 'string') {
-    const rec = (state.chars as Record<string, Record<string, unknown>>)[cond.char];
+    const rec = (state.chars as unknown as Record<string, Record<string, unknown>>)[cond.char];
     return !!rec && !!rec[cond.field];
   }
   return true;

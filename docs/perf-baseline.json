@@ -1,0 +1,283 @@
+{
+  "stamp": "2026-12-25 02:59",
+  "env": {
+    "node": "v24.13.0",
+    "platform": "darwin",
+    "browser": "chromium (playwright 1.58.2)",
+    "headless": true
+  },
+  "firstPlayableMs": 526,
+  "startToPlayableMs": 995,
+  "ipadFirstPlayableMs": 634,
+  "bundles": {
+    "jsRaw": 325387,
+    "jsGzip": 121016,
+    "cssRaw": 20791,
+    "cssGzip": 4961,
+    "htmlRaw": 1203,
+    "htmlGzip": 662,
+    "distTotal": 355035,
+    "singleFile": {
+      "kb": 339.2,
+      "gzipKB": 123.5
+    },
+    "jsFiles": [
+      "index-BUp36fAp.js"
+    ]
+  },
+  "samples": {
+    "cold": {
+      "frames": 108,
+      "seconds": 4.02,
+      "avgFps": 26.9,
+      "p95FrameMs": 50,
+      "maxFrameMs": 66.7,
+      "framesOver33ms": 49,
+      "framesOver50ms": 4
+    },
+    "idle": {
+      "frames": 140,
+      "seconds": 4.05,
+      "avgFps": 34.6,
+      "p95FrameMs": 33.4,
+      "maxFrameMs": 83.3,
+      "framesOver33ms": 10,
+      "framesOver50ms": 2
+    },
+    "warmFire": {
+      "frames": 127,
+      "seconds": 4.03,
+      "avgFps": 31.5,
+      "p95FrameMs": 33.4,
+      "maxFrameMs": 50,
+      "framesOver33ms": 33,
+      "framesOver50ms": 0
+    },
+    "ipadIdle": {
+      "frames": 150,
+      "seconds": 4.02,
+      "avgFps": 37.3,
+      "p95FrameMs": 33.4,
+      "maxFrameMs": 33.5,
+      "framesOver33ms": 18,
+      "framesOver50ms": 0
+    },
+    "ipadWarm": {
+      "frames": 101,
+      "seconds": 3.01,
+      "avgFps": 33.5,
+      "p95FrameMs": 33.4,
+      "maxFrameMs": 33.4,
+      "framesOver33ms": 5,
+      "framesOver50ms": 0
+    },
+    "stressCpu4x": {
+      "frames": 30,
+      "seconds": 3.04,
+      "avgFps": 9.9,
+      "p95FrameMs": 116.7,
+      "maxFrameMs": 150,
+      "framesOver33ms": 29,
+      "framesOver50ms": 29
+    }
+  },
+  "debug": {
+    "cold": {
+      "fps": 27.3,
+      "frameMs": 36.09,
+      "quality": 1,
+      "drawOps": 7,
+      "warmth": 0.06,
+      "camera": {
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      "particles": 3,
+      "actors": {
+        "anuo": [
+          468,
+          568
+        ],
+        "ali": [
+          782,
+          574
+        ],
+        "xiaoman": [
+          990,
+          590
+        ],
+        "ahe": [
+          656,
+          536
+        ]
+      },
+      "cutscene": false,
+      "logPos": [
+        404,
+        452
+      ],
+      "layerSize": [
+        1760,
+        1000
+      ]
+    },
+    "warm": {
+      "fps": 32,
+      "frameMs": 30.66,
+      "quality": 1,
+      "drawOps": 7,
+      "warmth": 0.36,
+      "camera": {
+        "x": 639.9999999999135,
+        "y": 360.00000000009896,
+        "zoom": 1.0000000000002884
+      },
+      "particles": 10,
+      "actors": {
+        "anuo": [
+          516,
+          606
+        ],
+        "ali": [
+          782,
+          574
+        ],
+        "xiaoman": [
+          990,
+          590
+        ],
+        "ahe": [
+          656,
+          536
+        ]
+      },
+      "cutscene": false,
+      "logPos": [
+        404,
+        452
+      ],
+      "layerSize": [
+        1760,
+        1000
+      ]
+    },
+    "ipad": {
+      "fps": 36.2,
+      "frameMs": 27.33,
+      "quality": 1,
+      "drawOps": 7,
+      "warmth": 0.06,
+      "camera": {
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      "particles": 3,
+      "actors": {
+        "anuo": [
+          468,
+          568
+        ],
+        "ali": [
+          782,
+          574
+        ],
+        "xiaoman": [
+          990,
+          590
+        ],
+        "ahe": [
+          656,
+          536
+        ]
+      },
+      "cutscene": false,
+      "logPos": [
+        404,
+        452
+      ],
+      "layerSize": [
+        1760,
+        1000
+      ]
+    }
+  },
+  "audioUnlocked": true,
+  "jsHeapMB": 10,
+  "checks": [
+    {
+      "name": "首屏可玩（桌面本地）",
+      "value": "526 ms",
+      "budget": "≤ 3000 ms",
+      "pass": true
+    },
+    {
+      "name": "点开始 → 可玩",
+      "value": "995 ms",
+      "budget": "≤ 1500 ms",
+      "pass": true
+    },
+    {
+      "name": "桌面空闲帧率（1600×900）",
+      "value": "34.6 fps (p95 33.4ms)",
+      "budget": "≥ 30 fps",
+      "pass": true
+    },
+    {
+      "name": "桌面暖态火焰帧率",
+      "value": "31.5 fps (p95 33.4ms)",
+      "budget": "≥ 30 fps",
+      "pass": true
+    },
+    {
+      "name": "iPad 视口 1024×768@2x 空闲帧率（自动降档后）",
+      "value": "37.3 fps (p95 33.4ms)",
+      "budget": "≥ 24 fps",
+      "pass": true
+    },
+    {
+      "name": "iPad 视口 1024×768@2x 暖态火焰帧率",
+      "value": "33.5 fps (p95 33.4ms)",
+      "budget": "≥ 24 fps",
+      "pass": true
+    },
+    {
+      "name": "JS 首包 gzip",
+      "value": "118.2 KB",
+      "budget": "≤ 500 KB",
+      "pass": true
+    },
+    {
+      "name": "CSS gzip",
+      "value": "4.8 KB",
+      "budget": "≤ 50 KB",
+      "pass": true
+    },
+    {
+      "name": "每帧绘制操作（drawOps，含预烘焙层）",
+      "value": "7 ops",
+      "budget": "≤ 60",
+      "pass": true
+    },
+    {
+      "name": "iPad 视口首屏可玩（1024×768@2x）",
+      "value": "634 ms",
+      "budget": "≤ 5000 ms",
+      "pass": true
+    },
+    {
+      "name": "单文件构建体积",
+      "value": "339.2 KB (gzip 123.5 KB)",
+      "budget": "≤ 900 KB",
+      "pass": true
+    },
+    {
+      "name": "控制台 error",
+      "value": "0",
+      "budget": "= 0",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

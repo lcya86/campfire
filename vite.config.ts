@@ -28,8 +28,7 @@ function voiceClipsPlugin(): Plugin {
         const b64 = fs.readFileSync(path.join(dir, f)).toString('base64');
         return `  ${JSON.stringify(f.replace(/\.mp3$/, ''))}: ${JSON.stringify('data:audio/mpeg;base64,' + b64)}`;
       });
-      this.addWatchFile(dir);
-      return `export const VOICE_CLIPS: Record<string, string> = {\n${entries.join(',\n')}\n};\nexport default VOICE_CLIPS;\n`;
+      return `export const VOICE_CLIPS = {\n${entries.join(',\n')}\n};\nexport default VOICE_CLIPS;\n`;
     },
   };
 }

@@ -4,6 +4,6 @@ dist-single/
 test-results/
 playwright-report/
 .vite/
+review/
 *.log
 .DS_Store
-review-tmp/

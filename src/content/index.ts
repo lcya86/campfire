@@ -80,3 +80,4 @@ export function getChar(id: CharId): CharEntry {
 }
 
 export { CHAR_IDS, type CharId } from '../core/types';
+export type { ChaptersFile, HotspotDef, ResidentDef, StringsFile, CharEntry, GoalDef, MusicDef, AudioFile, ThingsFile } from './schema';

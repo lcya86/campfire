@@ -289,7 +289,7 @@ export function lintContent(bundle: ContentBundle): LintResult {
   });
 
   // ---------- 6. audio ----------
-  for (const [key, m] of Object.entries(audio.music ?? {})) {
+  for (const [key, m] of Object.entries((audio.music ?? {}) as Record<string, import('./schema').MusicDef>)) {
     const p = `audio.music.${key}`;
     if (!(m.bpm >= 40 && m.bpm <= 120)) err('music.bpm', p, 'bpm 应在 40–120');
     if (!(m.stepsPerLoop >= 8 && m.stepsPerLoop <= 64)) err('music.loop', p, 'stepsPerLoop 应在 8–64');
@@ -300,7 +300,8 @@ export function lintContent(bundle: ContentBundle): LintResult {
     if (!Array.isArray(m.chords) || m.chords.length === 0) err('music.chords', p, '缺少 chords');
     for (const n of (m.chords ?? []).flat()) if (n < 36 || n > 84) err('music.chords.range', p, `和弦音高越界: ${n}`);
   }
-  for (const key of ['cold', 'warm']) if (!audio.music?.[key]) err('music.missing', `audio.music.${key}`, `缺少 ${key} 层音乐`);
+  const musicMap = (audio.music ?? {}) as unknown as Record<string, unknown>;
+  for (const key of ['cold', 'warm']) if (!musicMap[key]) err('music.missing', `audio.music.${key}`, `缺少 ${key} 层音乐`);
   if (Object.keys(audio.sfx ?? {}).length < 8) err('sfx.count', 'audio.sfx', 'SFX 至少 8 个');
   for (const vk of usedVoices) if (!voiceKeys.has(vk)) err('audio.voice.unknown', 'audio.voices', `引用了未知 voice「${vk}」`);
   if (Object.keys(audio.ambient ?? {}).length < 2) err('ambient.count', 'audio.ambient', '环境声至少 2 层');

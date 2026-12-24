@@ -18,7 +18,8 @@
     "perf:check": "node tools/perf-check.mjs",
     "shots": "node tools/screenshots.mjs",
     "record": "node tools/record-demo.mjs",
-    "voice": "bash scripts/gen-voice.sh"
+    "voice": "bash scripts/gen-voice.sh",
+    "verify:single": "node tools/verify-single.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.58.2",
